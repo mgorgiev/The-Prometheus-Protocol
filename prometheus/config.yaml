@@ -1,0 +1,42 @@
+# The Prometheus Protocol - Configuration
+# =========================================
+
+# Practitioner Agent Configuration
+practitioner:
+  llm:
+    provider: anthropic
+    model: claude-sonnet-4-20250514
+    temperature: 0.8
+    max_tokens: 1500
+  max_steps: 50
+  max_inventory: 10
+  verbose: true
+
+# Council of Elders Configuration
+council:
+  max_cross_exam_rounds: 3
+  enable_closing_arguments: true
+  archivist_clarifying_questions: 2
+  philosopher_on_conflict: true
+  verbose: true
+
+# Knowledge System Configuration
+knowledge:
+  manual_max_words: 500
+  kb_max_recipes: 50
+  kb_max_dangers: 20
+  kb_max_hypotheses: 30
+  memory_storage_path: "./prometheus_data"
+
+# Experiment Settings
+max_generations: 10
+auto_save: true
+save_interval: 1
+
+# Analysis Settings
+detect_superstitions: true
+pattern_min_occurrences: 2
+pattern_confidence_threshold: 0.6
+
+# Environment Settings
+# environment_seed: 42  # Uncomment for reproducibility
